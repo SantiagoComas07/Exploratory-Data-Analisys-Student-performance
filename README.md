@@ -8,10 +8,10 @@ The analysis builds three frequency tables, one for the math, reading, and writi
 
 ## Measures of Central Tendency
 
-### Measures of Central Tendency
-
 The analysis calculates the mean, median, and mode for math, reading, and writing scores to understand the students' performance.
 
 The results show that the three measures are relatively close, suggesting that the scores are generally centered around similar values across the three subjects.
 
+## Positional Measures
 
+The analysis also examines positional measures for math, reading, and writing scores, including the minimum, maximum, range, quartiles, interquartile range (IQR), deciles, and selected percentiles. These measures help describe the distribution of scores and how students are positioned across the performance scale.
