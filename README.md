@@ -15,3 +15,7 @@ The results show that the three measures are relatively close, suggesting that t
 ## Positional Measures
 
 The analysis also examines positional measures for math, reading, and writing scores, including the minimum, maximum, range, quartiles, interquartile range (IQR), deciles, and selected percentiles. These measures help describe the distribution of scores and how students are positioned across the performance scale.
+
+## Data Variability
+
+The analysis measures the dispersion of the math, reading, and writing scores using the range, the variance, the standard deviation, and the coefficient of variation (CV), which expresses the standard deviation as a percentage of the mean. The range captures the spread between the lowest and highest scores, the variance and standard deviation quantify how far scores typically deviate from the mean, and the CV allows comparing the relative variability across the three subjects regardless of their scale. 
